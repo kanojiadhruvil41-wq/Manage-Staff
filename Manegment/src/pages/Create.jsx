@@ -17,9 +17,9 @@ const Create = () => {
 
   return (
     <div className="w-full max-w-lg ">
-        <button className="text-emerald-400 text-3xl  hover:text-emerald-300 transition-colors" onClick={() => navigate('/')}>
-          &larr; 
-        </button>
+      <button className="text-emerald-400 text-3xl  hover:text-emerald-300 transition-colors" onClick={() => navigate('/')}>
+        &larr;
+      </button>
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
         <input
           type="text"
