@@ -7,7 +7,7 @@ import Create from './pages/Create'
 
 const App = () => {
   return (
-    <div className="flex items-center pt-4 flex-col bg-slate-950 min-h-screen w-full px-4">
+    <div className="flex items-center pt-4 flex-col bg-neutral-950 min-h-screen w-full px-4">
      <Routes>
      <Route path='/' element={<Home />} />
       <Route path='/info/:id' element={<Info />} />

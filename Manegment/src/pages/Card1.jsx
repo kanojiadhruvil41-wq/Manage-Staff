@@ -5,7 +5,7 @@ const Card = ({ employee }) => {
   const toPay = employee.salary - employee.credited;
 
   return (
-    <div className="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors w-full my-2 px-4 py-3.5 rounded-xl shadow-sm">
+    <div className="bg-neutral-900 border border-slate-800 hover:border-slate-700 transition-colors w-full my-2 px-4 py-3.5 rounded-xl shadow-sm">
       <Link
         to={`/info/${employee.id}`}
         className="flex justify-between items-center w-full"

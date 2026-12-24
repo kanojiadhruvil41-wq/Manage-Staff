@@ -24,14 +24,14 @@ const Create = () => {
         <input
           type="text"
           placeholder="Name"
-          className="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors rounded-xl px-4 py-3 text-slate-100"
+          className="bg-neutral-900 border border-slate-800 hover:border-slate-700 transition-colors rounded-xl px-4 py-3 text-slate-100"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
         <input
           type="number"
           placeholder="Salary"
-          className="bg-slate-900 border border-slate-800 hover:border-slate-700 transition-colors rounded-xl px-4 py-3 text-slate-100"
+          className="bg-neutral-900 border border-slate-800 hover:border-slate-700 transition-colors rounded-xl px-4 py-3 text-slate-100"
           value={salary}
           onChange={(e) => setSalary(e.target.value)}
         />

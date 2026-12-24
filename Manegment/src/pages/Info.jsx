@@ -122,7 +122,7 @@ const Info = () => {
         {!isEditingProfile && (
           <button
             onClick={openEditProfile}
-            className="bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-1.5 rounded-lg border border-slate-700 transition-colors cursor-pointer"
+            className="bg-neutral-800 hover:bg-slate-700 text-slate-200 text-xs font-medium px-3 py-1.5 rounded-lg border border-slate-700 transition-colors cursor-pointer"
           >
             Edit
           </button>
@@ -133,7 +133,7 @@ const Info = () => {
       {isEditingProfile ? (
         <form
           onSubmit={handleSaveProfile}
-          className="bg-slate-900 border border-slate-700 rounded-xl p-4 space-y-3"
+          className="bg-neutral-900 border border-slate-700 rounded-xl p-4 space-y-3"
         >
           <div className="flex justify-between items-center">
             <h3 className="text-sm font-semibold text-slate-200">
@@ -155,7 +155,7 @@ const Info = () => {
               required
               value={editName}
               onChange={(e) => setEditName(e.target.value)}
-              className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
+              className="w-full bg-neutral-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
             />
           </div>
 
@@ -170,7 +170,7 @@ const Info = () => {
                 required
                 value={editSalary}
                 onChange={(e) => setEditSalary(e.target.value)}
-                className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
+                className="w-full bg-neutral-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
               />
             </div>
 
@@ -184,7 +184,7 @@ const Info = () => {
                 required
                 value={editCredited}
                 onChange={(e) => setEditCredited(e.target.value)}
-                className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
+                className="w-full bg-neutral-950 border border-slate-800 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
               />
             </div>
           </div>
@@ -199,14 +199,14 @@ const Info = () => {
             <button
               type="button"
               onClick={() => setIsEditingProfile(false)}
-              className="bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm px-4 py-2 rounded-lg transition-colors cursor-pointer"
+              className="bg-neutral-800 hover:bg-slate-700 text-slate-300 text-sm px-4 py-2 rounded-lg transition-colors cursor-pointer"
             >
               Cancel
             </button>
           </div>
         </form>
       ) : (
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <div className="bg-neutral-900 border border-slate-800 rounded-xl p-4">
           <h2 className="text-slate-100 font-semibold text-xl">
             {employee.name}
           </h2>
@@ -243,7 +243,7 @@ const Info = () => {
         ) : (
           <form
             onSubmit={handleAddCredit}
-            className="flex gap-2 bg-slate-900 border border-slate-800 p-3 rounded-xl"
+            className="flex gap-2 bg-neutral-900 border border-slate-800 p-3 rounded-xl"
           >
             <input
               type="number"
@@ -252,7 +252,7 @@ const Info = () => {
               value={creditAmount}
               onChange={(e) => setCreditAmount(e.target.value)}
               autoFocus
-              className="flex-1 bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
+              className="flex-1 bg-neutral-900 border border-slate-700 focus:border-emerald-500 rounded-lg px-3 py-2 text-sm text-slate-100 focus:outline-none"
             />
             <button
               type="submit"
@@ -263,7 +263,7 @@ const Info = () => {
             <button
               type="button"
               onClick={() => setShowCreditBox(false)}
-              className="bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm px-3 py-2 rounded-lg cursor-pointer"
+              className="bg-neutral-800 hover:bg-slate-700 text-slate-300 text-sm px-3 py-2 rounded-lg cursor-pointer"
             >
               Cancel
             </button>
@@ -288,7 +288,7 @@ const Info = () => {
         {!hasStarted ? (
           <button
             onClick={handleStartOrContinueNote}
-            className="w-full bg-slate-900 border border-dashed border-slate-700 hover:border-emerald-500/60 hover:bg-slate-900/70 text-slate-300 py-4 rounded-xl text-sm font-medium transition-colors cursor-pointer"
+            className="w-full bg-neutral-900 border border-dashed border-slate-700 hover:border-emerald-500/60 hover:bg-neutral-900/70 text-slate-300 py-4 rounded-xl text-sm font-medium transition-colors cursor-pointer"
           >
             + Add Note
           </button>
@@ -301,9 +301,9 @@ const Info = () => {
             readOnly={!isEditingNote}
             rows={5}
             placeholder="Write payment details or notes here..."
-            className={`w-full bg-slate-900 border rounded-xl px-4 py-3 text-sm text-slate-200 leading-relaxed resize-none focus:outline-none transition-colors ${
+            className={`w-full bg-neutral-900 border rounded-xl px-4 py-3 text-sm text-slate-200 leading-relaxed resize-none focus:outline-none transition-colors ${
               isEditingNote
-                ? 'border-emerald-500/70 ring-1 ring-emerald-500/30'
+                ? 'border-emerald-100/70 ring-1 ring-emerald-500/30'
                 : 'border-slate-800 hover:border-slate-700 cursor-pointer'
             }`}
           />
